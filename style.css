@@ -1,0 +1,165 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+body {
+  background-color: #f7f7f7;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 30px;
+}
+.container {
+  width: 350px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  padding: 20px;
+  position: relative;
+}
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+h4 {
+  text-align: center;
+}
+#balance {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+.inc-exp-container {
+  display: flex;
+  justify-content: space-between;
+  background: #f4f4f4;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+.inc-exp-container div {
+  flex: 1;
+  text-align: center;
+}
+.money.plus {
+  color: green;
+}
+.money.minus {
+  color: red;
+}
+h3 {
+  margin: 15px 0 10px;
+}
+input, select, button {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+button {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background: #0056b3;
+}
+ul {
+  list-style: none;
+  max-height: 200px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+ul li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 10px;
+  border-left: 5px solid;
+  margin-bottom: 8px;
+  border-radius: 5px;
+}
+ul li.plus {
+  border-color: green;
+  color: green;
+}
+ul li.minus {
+  border-color: red;
+  color: red;
+}
+
+
+.delete-btn {
+  background: #f8d7da;
+  border: none;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.delete-btn i {
+  font-size: 12px;
+  color: red;
+}
+.delete-btn:hover {
+  background: #f5c6cb;
+}
+.delete-btn:focus,
+.delete-btn:active {
+  outline: none;
+  background: #f8d7da !important;
+}
+
+/* Dark mode */
+.dark-mode {
+  background: #121212;
+  color: #f7f7f7;
+}
+.dark-mode .container {
+  background: #2a2a2a;
+  color: #fff;
+}
+.dark-toggle {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  cursor: pointer;
+  font-size: 16px;
+  background: #f4f4f4;
+  padding: 8px;
+  border-radius: 50%;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  transition: background 0.3s ease;
+}
+.dark-toggle:hover {
+  background: #ddd;
+}
+.dark-mode .dark-toggle {
+  background: #333;
+  color: #fff;
+}
+
+/* Error message */
+.error {
+  color: red;
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+#download {
+  margin-top: 15px;
+}
+#filterInput {
+  margin-bottom: 15px;
+}
